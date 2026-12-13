@@ -1,5 +1,5 @@
 
-const URL_INDONESIA = "https://urly.fi/4itN";
+const URL_INDONESIA = "https://urly.fi/4itP";
 const URL_UNITED_STATES = "https://juicy.bio/exclusive-me168";
 const URL_GLOBAL = "https://meppmr4.love-romanceflirt.com/lpk2huu?s1=BB25616899&cid=BB25616899";
 
