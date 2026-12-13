@@ -1,5 +1,5 @@
 
-const URL_INDONESIA = "https://urly.fi/4itP";
+const URL_INDONESIA = "https://urly.fi/4itT";
 const URL_UNITED_STATES = "https://juicy.bio/exclusive-me168";
 const URL_GLOBAL = "https://juicy.bio/exclusive-me168";
 
