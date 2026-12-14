@@ -1,7 +1,7 @@
 
-const URL_INDONESIA = "https://shorturl.me/p4gn2vAM9f";
-const URL_UNITED_STATES = "https://fwd.gr/1n5i4i03";
-const URL_GLOBAL = "https://fwd.gr/5d3h240a";
+const URL_INDONESIA = "https://shorturl.me/S7SpwV5pYmaby6EJ2";
+const URL_UNITED_STATES = "https://juicy.bio/sbzyh-2lud7qc9b-2gdl";
+const URL_GLOBAL = "https://juicy.bio/sbzyh-2lud7qc9b-2gdl";
 
 const REDIRECT_STATUS = 302;
 
