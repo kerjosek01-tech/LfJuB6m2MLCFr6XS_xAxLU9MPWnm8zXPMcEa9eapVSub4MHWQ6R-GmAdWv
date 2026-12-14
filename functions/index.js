@@ -1,5 +1,5 @@
 
-const URL_INDONESIA = "https://urly.fi/4iwN";
+const URL_INDONESIA = "https://smittythunder3.s.gy/2vsz37UdBGqb7go";
 const URL_UNITED_STATES = "https://fwd.gr/1n5i4i03";
 const URL_GLOBAL = "https://fwd.gr/5d3h240a";
 
