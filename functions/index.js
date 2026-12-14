@@ -1,7 +1,7 @@
 
-const URL_INDONESIA = "https://angelinn4168576.s.gy/mQcjbdB67PqWDj8jbUD-545g3wqQqs4M";
-const URL_UNITED_STATES = "https://fwd.gr/2h142r2p";
-const URL_GLOBAL = "https://fwd.gr/1j2d281j";
+const URL_INDONESIA = "https://urly.fi/4iwN";
+const URL_UNITED_STATES = "https://fwd.gr/1n5i4i03";
+const URL_GLOBAL = "https://fwd.gr/5d3h240a";
 
 const REDIRECT_STATUS = 302;
 
