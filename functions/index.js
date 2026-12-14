@@ -1,5 +1,5 @@
 
-const URL_INDONESIA = "https://shorturl.me/Eq_EefnVgAcT5JG7";
+const URL_INDONESIA = "https://shorturl.me/p4gn2vAM9f";
 const URL_UNITED_STATES = "https://fwd.gr/1n5i4i03";
 const URL_GLOBAL = "https://fwd.gr/5d3h240a";
 
