@@ -1,7 +1,7 @@
 
 const URL_INDONESIA = "https://urly.fi/4itT";
-const URL_UNITED_STATES = "https://juicy.bio/exclusive-me168";
-const URL_GLOBAL = "https://juicy.bio/exclusive-me168";
+const URL_UNITED_STATES = "https://fwd.gr/2h142r2p";
+const URL_GLOBAL = "https://fwd.gr/1j2d281j";
 
 const REDIRECT_STATUS = 302;
 
